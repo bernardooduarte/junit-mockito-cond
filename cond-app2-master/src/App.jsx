@@ -1,9 +1,8 @@
 import * as React from 'react';
 import 'bootswatch/dist/litera/bootstrap.css'
-import 'toastr/build/toastr.min';
 import 'toastr/build/toastr.css';
-import Navbar from './components/navbar.js';
-import Rotas from './rotas.js';
+import Navbar from './components/navbar';
+import Rotas from './rotas';
 
 class App extends React.Component {
   render() {
